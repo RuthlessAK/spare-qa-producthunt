@@ -127,3 +127,19 @@ See [`docs/FINDINGS.md`](docs/FINDINGS.md). Findings distinguish direct observat
 ## AI usage
 
 AI assistants were used for scaffolding and documentation refinement. The submitted code and test decisions should be reviewed and understood by the candidate before submission, consistent with the assignment instructions.
+
+## Test Execution Results
+
+The automated suites were executed successfully against Product Hunt on December 29, 2026.
+
+| Suite | Tests | Passed | Failed |
+|---|---:|---:|---:|
+| Playwright E2E | 7 | 7 | 0 |
+| Bun API | 7 | 7 | 0 |
+| **Total** | **14** | **14** | **0** |
+
+- E2E execution: 20.4 seconds.
+- API execution: 4.95 seconds.
+- API assertions: 94.
+
+These results represent the execution environment and application behaviour at the time of testing.
