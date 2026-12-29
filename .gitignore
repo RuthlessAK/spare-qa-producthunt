@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.bun/
+
+# Environment & secrets
+.env
+.env.local
+*.local
+
+# Playwright
+e2e/test-results/
+e2e/playwright-report/
+e2e/blob-report/
+e2e/results.xml
+
+# API test artefacts
+api-tests/results.xml
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
